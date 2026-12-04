@@ -1,0 +1,96 @@
+<div class="min-h-screen bg-[#F5F6F0] flex items-center justify-center px-5 py-12">
+
+  <div class="w-full max-w-md">
+
+    <!-- Logo -->
+    <div class="text-center mb-10">
+      <div class="w-14 h-14 bg-[#164E3B] rounded-2xl flex items-center justify-center mx-auto mb-5 shadow-lg shadow-green-900/10">
+        <span class="text-white text-2xl font-bold">G</span>
+      </div>
+
+      <h1 class="text-3xl font-bold text-[#183C30] tracking-tight">
+        Gestify
+      </h1>
+
+      <p class="text-[#7A8980] mt-2 text-sm">
+        Gestiona mejor. Crece sin límites.
+      </p>
+    </div>
+
+    <!-- Card -->
+    <div class="bg-white rounded-3xl p-8 sm:p-10 shadow-sm border border-[#E8ECE5]">
+
+      <div class="mb-8">
+        <h2 class="text-2xl font-semibold text-[#183C30]">
+          ¡Qué bueno verte!
+        </h2>
+
+        <p class="text-sm text-[#87938B] mt-2">
+          Ingresa tus credenciales para continuar.
+        </p>
+      </div>
+
+      <form class="space-y-6">
+
+        <!-- Email -->
+        <div>
+          <label for="email" class="block text-sm font-semibold text-[#354D40] mb-2">
+            Correo electrónico
+          </label>
+
+          <input
+            type="email"
+            id="email"
+            placeholder="nombre@empresa.com"
+            class="w-full px-4 py-3.5 rounded-xl border border-[#DFE6DF] bg-[#FAFBF8] text-[#183C30] placeholder-[#A5B0A7] outline-none focus:border-[#267653] focus:ring-4 focus:ring-[#267653]/10 transition"
+          />
+        </div>
+
+        <!-- Password -->
+        <div>
+          <div class="flex items-center justify-between mb-2">
+            <label for="password" class="text-sm font-semibold text-[#354D40]">
+              Contraseña
+            </label>
+          </div>
+
+          <input
+            type="password"
+            id="password"
+            placeholder="Ingresa tu contraseña"
+            class="w-full px-4 py-3.5 rounded-xl border border-[#DFE6DF] bg-[#FAFBF8] text-[#183C30] placeholder-[#A5B0A7] outline-none focus:border-[#267653] focus:ring-4 focus:ring-[#267653]/10 transition"
+          />
+        </div>
+
+        <!-- Button -->
+        <button
+          type="submit"
+          class="w-full bg-[#164E3B] hover:bg-[#206447] text-white font-semibold py-3.5 rounded-xl transition duration-200 shadow-md shadow-green-900/10"
+        >
+          Iniciar sesión
+        </button>
+
+      </form>
+
+      <!-- Register -->
+      <div class="mt-8 pt-6 border-t border-[#EDF0EA] text-center">
+        <p class="text-sm text-[#87938B]">
+          ¿Todavía no tienes una cuenta?
+          <a
+            routerLink="/register"
+            class="font-semibold text-[#267653] hover:text-[#164E3B] transition"
+          >
+            Crear cuenta
+          </a>
+        </p>
+      </div>
+
+    </div>
+
+    <p class="text-center text-xs text-[#A0AAA2] mt-8">
+      © 2026 Gestify · Gestión inteligente de productos
+    </p>
+
+  </div>
+
+</div>

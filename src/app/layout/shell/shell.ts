@@ -1,9 +1,14 @@
-import { Component } from '@angular/core';
+import { Component, inject } from '@angular/core';
+import { RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
+import { AuthService } from '../../core/services/auth.service';
 
 @Component({
-  imports: [],
+  imports: [RouterOutlet, RouterLink, RouterLinkActive],
   selector: 'app-shell',
   styleUrl: './shell.css',
   templateUrl: './shell.html',
 })
-export class Shell {}
+
+export class Shell {
+  protected readonly auth = inject(AuthService)
+}

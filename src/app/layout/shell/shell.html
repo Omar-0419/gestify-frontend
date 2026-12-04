@@ -1,1 +1,53 @@
-<p>shell works!</p>
+<header class="w-full bg-white border-b border-[#E8ECE5]">
+  <nav class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+
+    <!-- Logo -->
+    <a routerLink="/" class="flex items-center gap-3">
+      <div class="w-10 h-10 bg-[#164E3B] rounded-xl flex items-center justify-center">
+        <span class="text-white text-xl font-bold">G</span>
+      </div>
+
+      <span class="text-2xl font-bold tracking-tight text-[#183C30]">
+        Gestify
+      </span>
+    </a>
+
+    <!-- Navigation -->
+    <div class="hidden md:flex items-center gap-8">
+      <a
+        routerLink="/"
+        routerLinkActive="text-[#267653]"
+        [routerLinkActiveOptions]="{ exact: true }"
+        class="text-sm font-medium text-[#718078] hover:text-[#164E3B] transition"
+      >
+        Inicio
+      </a>
+
+      <a
+        routerLink="/products"
+        routerLinkActive="text-[#267653]"
+        class="text-sm font-medium text-[#718078] hover:text-[#164E3B] transition"
+      >
+        Productos
+      </a>
+    </div>
+
+    <!-- User actions -->
+    <div class="flex items-center gap-4">
+
+      <a
+        routerLink="/login"
+        class="px-5 py-2.5 bg-[#164E3B] hover:bg-[#206447] text-white text-sm font-semibold rounded-xl transition"
+      >
+        Iniciar sesión
+      </a>
+
+    </div>
+
+  </nav>
+</header>
+
+<!-- Aquí se renderizan las rutas hijas -->
+<main class="min-h-[calc(100vh-5rem)] bg-[#F5F6F0]">
+  <router-outlet />
+</main>
